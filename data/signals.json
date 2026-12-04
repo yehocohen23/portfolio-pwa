@@ -1,34 +1,34 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T21:43:13.241Z",
+ "generatedAt": "2026-12-04T11:12:21.190Z",
  "simulated": false,
- "notice": "מחירים יומיים אמיתיים (Yahoo Finance). שער הדולר: בנק ישראל. SEC EDGAR submissions. 8-K 4.01/4.02/5.02 נקראו ל-529 סמלים. טופס 4 והפתעת רווח לא נסרקו. going concern לא נסרק (אין שדה מובנה בלי קריאת המסמך המלא).",
+ "notice": "מחירים יומיים אמיתיים (Yahoo Finance). שער הדולר: בנק ישראל. SEC EDGAR submissions. 8-K 4.01/4.02/5.02 נקראו ל-528 סמלים. טופס 4 והפתעת רווח לא נסרקו. going concern לא נסרק (אין שדה מובנה בלי קריאת המסמך המלא).",
  "technicalAsOf": "2026-11-30",
  "technicalNote": "T1–T3 ו-DD מחושבים מסוף החודש האחרון שהושלם (js/logic.js), לא כל יום. מחיר יומי משמש לשינוי שווי. מכפיל וצמיחת הכנסות לא נאספו — חסר, לא הומצא. טופס 4 לא נסרק.",
  "universeSize": 556,
- "pricedCount": 555,
- "unpricedCount": 1,
+ "pricedCount": 554,
+ "unpricedCount": 2,
  "filings": {
   "status": "ok",
-  "detail": "SEC EDGAR submissions. 8-K 4.01/4.02/5.02 נקראו ל-529 סמלים. טופס 4 והפתעת רווח לא נסרקו. going concern לא נסרק (אין שדה מובנה בלי קריאת המסמך המלא).",
+  "detail": "SEC EDGAR submissions. 8-K 4.01/4.02/5.02 נקראו ל-528 סמלים. טופס 4 והפתעת רווח לא נסרקו. going concern לא נסרק (אין שדה מובנה בלי קריאת המסמך המלא).",
   "form4": "not_scanned",
   "goingConcern": "not_scanned",
   "earningsSurprise": "not_obtainable"
  },
  "fx": {
-  "USDILS": 3.27,
-  "date": "2026-12-03",
+  "USDILS": 3.291,
+  "date": "2026-12-04",
   "source": "בנק ישראל, שער יציג (PublicApi/GetExchangeRates)"
  },
  "crypto": {
   "BTC": {
-   "usd": 53516,
-   "date": "2026-12-03",
+   "usd": 51147,
+   "date": "2026-12-04",
    "source": "CoinGecko simple price, no API key"
   },
   "ETH": {
-   "usd": 1632.55,
-   "date": "2026-12-03",
+   "usd": 1563.92,
+   "date": "2026-12-04",
    "source": "CoinGecko simple price, no API key"
   },
   "source": "CoinGecko simple price, no API key"
@@ -356,7 +356,7 @@
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
    "t1": false,
-   "decile": 4,
+   "decile": 5,
    "events": [],
    "form4": [],
    "form4Note": "טופס 4 לא נסרק — לא הומצאו עסקאות"
@@ -683,6 +683,12 @@
    "t1": true,
    "decile": 1,
    "events": [
+    {
+     "type": "exec_departure",
+     "date": "2026-12-03",
+     "source": "SEC EDGAR 8-K item 5.02, filed 2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000095/alny-20261203.htm"
+    },
     {
      "type": "exec_departure",
      "date": "2026-11-05",
@@ -1972,6 +1978,12 @@
    "t1": false,
    "decile": 2,
    "events": [
+    {
+     "type": "exec_departure",
+     "date": "2026-12-03",
+     "source": "SEC EDGAR 8-K item 5.02, filed 2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526487151/bro-20261201.htm"
+    },
     {
      "type": "exec_departure",
      "date": "2026-10-22",
@@ -3852,7 +3864,7 @@
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
    "t1": false,
-   "decile": 5,
+   "decile": 6,
    "events": [],
    "form4": [],
    "form4Note": "טופס 4 לא נסרק — לא הומצאו עסקאות"
@@ -6046,7 +6058,7 @@
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
    "t1": false,
-   "decile": 3,
+   "decile": 4,
    "events": [
     {
      "type": "exec_departure",
@@ -6364,7 +6376,7 @@
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
    "t1": false,
-   "decile": 2,
+   "decile": 3,
    "events": [
     {
      "type": "exec_departure",
@@ -6427,7 +6439,7 @@
    "peak252": 26.11,
    "dd": -0.04519342311726948,
    "t2": false,
-   "lastClose": 25.655,
+   "lastClose": 25.66,
    "prevClose": 25.59,
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
@@ -6637,7 +6649,7 @@
    "peak252": 752.88,
    "dd": -0.05796410366248228,
    "t2": true,
-   "lastClose": 712.045,
+   "lastClose": 712.05,
    "prevClose": 720.92,
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
@@ -6977,8 +6989,8 @@
    "prevClose": 420.49,
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
-   "t1": true,
-   "decile": 1,
+   "t1": false,
+   "decile": 2,
    "events": [
     {
      "type": "exec_departure",
@@ -8344,7 +8356,7 @@
    "peak252": 102.92,
    "dd": -0.3981733411515108,
    "t2": false,
-   "lastClose": 66.835,
+   "lastClose": 66.84,
    "prevClose": 61.83,
    "closeDate": "2026-12-03",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
@@ -11560,18 +11572,18 @@
   },
   {
    "symbol": "SNDK",
-   "asOf": "2026-11-19",
-   "close": 94.395,
-   "r12_1": 4.626995516745483,
-   "r12": 2.083166601585424,
-   "sma10m": 159.5424,
+   "asOf": "2026-10-30",
+   "close": 143.8613,
+   "r12_1": 7.747748757423409,
+   "r12": 4.6316794441727005,
+   "sma10m": 157.306,
    "t3": true,
    "peak252": 291.875,
-   "dd": -0.6765910179252543,
+   "dd": -0.5071134840906049,
    "t2": false,
-   "lastClose": 101.12,
-   "prevClose": 94.395,
-   "closeDate": "2026-12-03",
+   "lastClose": 94.395,
+   "prevClose": 97.0275,
+   "closeDate": "2026-11-19",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
    "t1": false,
    "decile": 10,
@@ -12213,34 +12225,6 @@
      "date": "2026-09-28",
      "source": "SEC EDGAR 8-K item 5.02, filed 2026-09-28",
      "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000050/tdy-20260928.htm"
-    }
-   ],
-   "form4": [],
-   "form4Note": "טופס 4 לא נסרק — לא הומצאו עסקאות"
-  },
-  {
-   "symbol": "TECH",
-   "asOf": "2026-11-30",
-   "close": 72.88,
-   "r12_1": 0.1250193745076691,
-   "r12": 0.12764970370726259,
-   "sma10m": 65.132,
-   "t3": false,
-   "peak252": 72.88,
-   "dd": 0,
-   "t2": false,
-   "lastClose": 72.99,
-   "prevClose": 72.99,
-   "closeDate": "2026-12-02",
-   "priceSource": "Yahoo Finance chart, daily bars, no API key",
-   "t1": false,
-   "decile": 6,
-   "events": [
-    {
-     "type": "exec_departure",
-     "date": "2026-12-02",
-     "source": "SEC EDGAR 8-K item 5.02, filed 2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_8k.htm"
     }
    ],
    "form4": [],
