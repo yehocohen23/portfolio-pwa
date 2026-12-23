@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T03:28:40.787Z",
+ "generatedAt": "2026-12-23T02:43:59.484Z",
  "simulated": false,
  "notice": "מחירים יומיים אמיתיים (Yahoo Finance). שער הדולר: בנק ישראל. SEC EDGAR submissions. 8-K 4.01/4.02/5.02 נקראו ל-532 סמלים. טופס 4 והפתעת רווח לא נסרקו. going concern לא נסרק (אין שדה מובנה בלי קריאת המסמך המלא).",
  "technicalAsOf": "2026-11-30",
@@ -16,19 +16,19 @@
   "earningsSurprise": "not_obtainable"
  },
  "fx": {
-  "USDILS": 3.327,
-  "date": "2026-12-21",
+  "USDILS": 3.333,
+  "date": "2026-12-22",
   "source": "בנק ישראל, שער יציג (PublicApi/GetExchangeRates)"
  },
  "crypto": {
   "BTC": {
-   "usd": 45590,
-   "date": "2026-12-21",
+   "usd": 46953,
+   "date": "2026-12-22",
    "source": "CoinGecko simple price, no API key"
   },
   "ETH": {
-   "usd": 1504.4,
-   "date": "2026-12-21",
+   "usd": 1511.37,
+   "date": "2026-12-22",
    "source": "CoinGecko simple price, no API key"
   },
   "source": "CoinGecko simple price, no API key"
@@ -6586,9 +6586,9 @@
    "peak252": 557.85,
    "dd": -0.2144662353085085,
    "t2": false,
-   "lastClose": 440.11,
-   "prevClose": 435.4,
-   "closeDate": "2026-12-21",
+   "lastClose": 432.31,
+   "prevClose": 440.11,
+   "closeDate": "2026-12-22",
    "priceSource": "Yahoo Finance chart, daily bars, no API key",
    "t1": false,
    "decile": 4,
