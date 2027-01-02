@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T03:01:26.805Z",
+ "generatedAt": "2027-01-02T02:51:12.080Z",
  "simulated": false,
  "notice": "מחירים יומיים אמיתיים (Yahoo Finance). שער הדולר: בנק ישראל. SEC EDGAR submissions. 8-K 4.01/4.02/5.02 נקראו ל-534 סמלים. טופס 4 והפתעת רווח לא נסרקו. going concern לא נסרק (אין שדה מובנה בלי קריאת המסמך המלא).",
  "technicalAsOf": "2026-11-30",
@@ -22,13 +22,13 @@
  },
  "crypto": {
   "BTC": {
-   "usd": 49279,
-   "date": "2026-12-31",
+   "usd": 47285,
+   "date": "2027-01-01",
    "source": "CoinGecko simple price, no API key"
   },
   "ETH": {
-   "usd": 1592.42,
-   "date": "2026-12-31",
+   "usd": 1546.32,
+   "date": "2027-01-01",
    "source": "CoinGecko simple price, no API key"
   },
   "source": "CoinGecko simple price, no API key"
